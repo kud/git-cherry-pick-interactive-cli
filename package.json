@@ -39,7 +39,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@inquirer/prompts": "9.0.0",
+    "@inquirer/prompts": "10.0.0",
     "chalk": "6.0.1",
     "simple-git": "4.3.0"
   },
