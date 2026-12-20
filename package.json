@@ -41,12 +41,12 @@
   "dependencies": {
     "@inquirer/prompts": "9.0.0",
     "chalk": "6.0.1",
-    "simple-git": "4.2.2"
+    "simple-git": "4.3.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "tsup": "9.0.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   }
